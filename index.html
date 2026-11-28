@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>釜山4日獨旅行程 | 西面住宿版</title>
+<style>
+  :root{
+    --bg:#0f1115;
+    --card:#1a1d24;
+    --card2:#22262f;
+    --line:#2e333d;
+    --text:#e8eaed;
+    --muted:#9aa3b2;
+    --accent:#ff8a5c;
+    --accent2:#5cc8ff;
+    --green:#7bd88f;
+    --radius:16px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei",sans-serif;
+    background:var(--bg);color:var(--text);line-height:1.65;
+    padding:0 0 60px;
+  }
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  header{
+    padding:48px 20px 32px;text-align:center;
+    background:linear-gradient(160deg,#1b2230 0%,#0f1115 70%);
+    border-bottom:1px solid var(--line);
+  }
+  header h1{font-size:30px;letter-spacing:1px;margin-bottom:10px}
+  header p{color:var(--muted);font-size:15px}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+  .tag{background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:13px;color:var(--muted)}
+  .tag.hl{color:var(--accent);border-color:#3d2a22}
+
+  .overview{
+    display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:14px;margin:28px 0;
+  }
+  .ov-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .ov-card .num{font-size:22px;font-weight:700;color:var(--accent2)}
+  .ov-card .label{font-size:13px;color:var(--muted);margin-top:4px}
+
+  section{margin-top:36px}
+  h2{font-size:22px;margin-bottom:18px;padding-left:12px;border-left:4px solid var(--accent)}
+  h3{font-size:17px;margin:18px 0 10px;color:var(--accent2)}
+
+  .day{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:22px;margin-bottom:20px;
+  }
+  .day-head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+  .day-badge{background:var(--accent);color:#0f1115;font-weight:700;border-radius:10px;padding:4px 12px;font-size:14px}
+  .day-title{font-size:18px;font-weight:600}
+  .day-sub{color:var(--muted);font-size:13px}
+
+  .timeline{list-style:none}
+  .timeline li{position:relative;padding:0 0 18px 28px;border-left:1px dashed var(--line);margin-left:8px}
+  .timeline li:last-child{border-left:none;padding-bottom:0}
+  .timeline li::before{
+    content:"";position:absolute;left:-6px;top:6px;width:11px;height:11px;border-radius:50%;
+    background:var(--accent2);border:2px solid var(--bg);
+  }
+  .time{font-size:13px;color:var(--muted)}
+  .place{font-weight:600;margin:2px 0}
+  .desc{font-size:14px;color:#c4cbd6}
+  .maps{margin-top:6px}
+  .maps a{
+    display:inline-block;font-size:12.5px;color:var(--accent2);text-decoration:none;
+    border:1px solid var(--line);border-radius:8px;padding:3px 10px;margin:3px 6px 0 0;
+    background:var(--card2);
+  }
+  .maps a:hover{border-color:var(--accent2)}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+  .item .name{font-weight:600;margin-bottom:4px}
+  .item .meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+  .item .note{font-size:13.5px;color:#c4cbd6}
+  .item a{color:var(--accent2);text-decoration:none;font-size:13px}
+
+  .tips{background:var(--card2);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .tips ul{padding-left:18px}
+  .tips li{margin:8px 0;font-size:14px;color:#c4cbd6}
+
+  .warn{background:#2a1f1c;border:1px solid #4a3028;border-radius:12px;padding:14px 16px;margin-top:14px;font-size:13.5px;color:#f0c4b4}
+
+  footer{margin-top:50px;text-align:center;color:var(--muted);font-size:13px}
+  @media(max-width:600px){
+    header h1{font-size:24px}
+    .day{padding:16px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>釜山 4 日 3 晚 · 獨旅行程</h1>
+  <p>第三次釜山｜住西面阿班｜二刷白淺灘・海雲台｜新世界 + Spa Land 汗蒸幕｜男裝平價採買</p>
+  <div class="tags">
+    <span class="tag hl">12 月初淡季</span>
+    <span class="tag">機票 ≤ NT$6000</span>
+    <span class="tag">當地 ≤ NT$20000</span>
+    <span class="tag">WOWPASS 支付</span>
+    <span class="tag">純釜山・不跑濟州</span>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="overview">
+    <div class="ov-card"><div class="num">4 天 3 晚</div><div class="label">純釜山慢逛，不趕景點</div></div>
+    <div class="ov-card"><div class="num">西面站</div><div class="label">住宿：阿班飯店（Arban）</div></div>
+    <div class="ov-card"><div class="num">跳過</div><div class="label">松島・海岸列車・X the SKY</div></div>
+    <div class="ov-card"><div class="num">重點</div><div class="label">男裝血拼・汗蒸幕・海景二刷</div></div>
+  </div>
+
+  <!-- ============ DAY 1 ============ -->
+  <section>
+    <h2>每日行程</h2>
+
+    <div class="day">
+      <div class="day-head">
+        <span class="day-badge">Day 1</span>
+        <span class="day-title">抵達釜山 → 白淺灘文化村 → 太宗台</span>
+        <span class="day-sub">海景斷崖日落，入住西面阿班</span>
+      </div>
+      <ul class="timeline">
+        <li>
+          <div class="time">下午</div>
+          <div class="place">金海機場 → 西面站（阿班飯店寄放行李）</div>
+          <div class="desc">機場輕軌轉 2 號線到西面站，飯店可免費寄行李。</div>
+          <div class="maps">
+            <a href="https://www.google.com/maps/search/아반이호텔+부산서면" target="_blank">住宿 · Arban Hotel 西面</a>
+          </div>
+        </li>
+        <li>
+          <div class="time">下午</div>
+          <div class="place">白淺灘文化村（二刷）</div>
+          <div class="desc">沿海步道慢慢走，挑一間懸崖海景咖啡廳坐下發呆，避開旅行團高峰。</div>
+          <div class="maps">
+            <a href="https://www.google.com/maps/search/흰여울문화마을+부산" target="_blank">白淺灘文化村</a>
+          </div>
+        </li>
+        <li>
+          <div class="time">傍晚</div>
+          <div class="place">太宗台</div>
+          <div class="desc">海岸步道看斷崖大海，想省力搭園區小火車；12 月日落早，17:00 前進場。</div>
+          <div class="maps">
+            <a href="https://www.google.com/maps/search/태종대+부산" target="_blank">太宗台</a>
+          </div>
+        </li>
+        <li>
+          <div class="time">晚上</div>
+          <div class="place">返回西面，商圈晚餐</div>
+          <div class="desc">豬肉湯飯、烤腸或烤肉，逛街輕鬆散步。</div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- ============ DAY 2 ============ -->
+    <div class="day">
+      <div class="day-head">
+        <span class="day-badge">Day 2</span>
+        <span class="day-title">西面男裝血拼日（本日重點）</span>
+        <span class="day-sub">阿班步行圈，品牌店 + 地下街 + 田浦洞小店</span>
+      </div>
+      <ul class="timeline">
+        <li>
+          <div class="time">上午</div>
+          <div class="place">三井塔 삼정타워 → 8Seconds / Wonder Place</div>
+          <div class="desc">通勤休閒、牛仔、針織與街頭混搭，男裝選擇多。</div>
+          <div class="maps">
+            <a href="https://www.google.com/maps/search/삼정타워+부산서면" target="_blank">三井塔</a>
+            <a href="https://www.google.com/maps/search/에잇세컨즈+부산삼정타워점" target="_blank">8Seconds 三井塔店</a>
+          </div>
+        </li>
+        <li>
+          <div class="time">中午</div>
+          <div class="place">西面樂天百貨美食街用餐</div>
+          <div class="desc">逛街中場休息。</div>
+        </li>
+        <li>
+          <div class="time">下午</div>
+          <div class="place">Musinsa Standard → SPAO → A Land</div>
+          <div class="desc">Musinsa 為首推基礎款；SPAO 平價實穿；A Land 偏小眾工裝復古。</div>
+          <div class="maps">
+            <a href="https://www.google.com/maps/search/무신사스탠다드+서면점" target="_blank">Musinsa Standard 西面店</a>
+            <a href="https://www.google.com/maps/search/스파오+서면중앙점" target="_blank">SPAO 西面中央店</a>
+            <a href="https://www.google.com/maps/search/알랜드+서면점" target="_blank">A Land 西面店</a>
+          </div>
+        </li>
+        <li>
+          <div class="time">傍晚</div>
+          <div class="place">西面地下街 + 田浦洞 WASSUP 小店群</div>
+          <div class="desc">地下街可小議價；田浦洞一帶本地人愛逛，clean fit 褲款、打底居多。</div>
+          <div class="maps">
+            <a href="https://www.google.com/maps/search/서면지하상가+부산" target="_blank">西面地下街</a>
+            <a href="https://www.google.com/maps/search/전포동+와섭+부산" target="_blank">田浦洞小店群</a>
+          </div>
+        </li>
+        <li>
+          <div class="time">晚上（彈性）</div>
+          <div class="place">荒嶺山夜景 / 虎川文化平台</div>
+          <div class="desc">想登高看城市 + 港口全景就去荒嶺山；想安靜少人就去虎川。山上風極冷，厚外套必備。</div>
+          <div class="maps">
+            <a href="https://www.google.com/maps/search/황령산전망쉼터+부산" target="_blank">荒嶺山展望台</a>
+            <a href="https://www.google.com/maps/search/호천문화플랫폼+부산" target="_blank">虎川文化平台</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- ============ DAY 3 ============ -->
+    <div class="day">
+      <div class="day-head">
+        <span class="day-badge">Day 3</span>
+        <span class="day-title">海雲台二刷 → 新世界 Centum City → Spa Land 汗蒸幕</span>
+        <span class="day-sub">海邊散步後，百貨 + 汗蒸一次完成</span>
+      </div>
+      <ul class="timeline">
+        <li>
+          <div class="time">上午</div>
+          <div class="place">海雲台沙灘 + 冬柏島環狀步道</div>
+          <div class="desc">安靜樹林步道看海岸線全景，補上次沒仔細逛的段。</div>
+          <div class="maps">
+            <a href="https://www.google.com/maps/search/해운대해수욕장" target="_blank">海雲台海水浴場</a>
+            <a href="https://www.google.com/maps/search/동백섬+부산" target="_blank">冬柏島</a>
+          </div>
+        </li>
+        <li>
+          <div class="time">中午</div>
+          <div class="place">海雲台鮑魚粥 / 海鮮湯飯</div>
+          <div class="desc">清淡一餐，接著逛街。</div>
+        </li>
+        <li>
+          <div class="time">下午</div>
+          <div class="place">新世界百貨 Centum City 慢慢逛</div>
+          <div class="desc">超市、零食、Olive Young、雜貨與精品一次逛足。</div>
+          <div class="maps">
+            <a href="https://www.google.com/maps/search/신세계백화점+센텀시티점" target="_blank">新世界 Centum City</a>
+          </div>
+        </li>
+        <li>
+          <div class="time">傍晚</div>
+          <div class="place">Spa Land 汗蒸幕</div>
+          <div class="desc">Naver 線上購票較便宜；烤雞蛋 + 甜米露必試。裸湯區禁止拍照，手環離場統一結帳。</div>
+          <div class="maps">
+            <a href="https://www.google.com/maps/search/스파랜드+센텀시티" target="_blank">Spa Land Centum City</a>
+          </div>
+        </li>
+        <li>
+          <div class="time">晚上</div>
+          <div class="place">回西面，清淡湯飯收尾</div>
+          <div class="desc">蒸完避免油膩，回西面找湯飯或簡餐。</div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- ============ DAY 4 ============ -->
+    <div class="day">
+      <div class="day-head">
+        <span class="day-badge">Day 4</span>
+        <span class="day-title">五六島 + 二妓台步道 → 西面採買 → 機場</span>
+        <span class="day-sub">礁石海岸輕徒步，補伴手禮後返程</span>
+      </div>
+      <ul class="timeline">
+        <li>
+          <div class="time">上午</div>
+          <div class="place">五六島天空步道 + 二妓台海岸步道</div>
+          <div class="desc">本地人愛去的礁石海岸，人少舒服；步道風大，注意保暖。</div>
+          <div class="maps">
+            <a href="https://www.google.com/maps/search/오륙도+부산" target="_blank">五六島</a>
+            <a href="https://www.google.com/maps/search/이기대+부산" target="_blank">二妓台步道</a>
+          </div>
+        </li>
+        <li>
+          <div class="time">中午</div>
+          <div class="place">就近海鮮麵 / 簡餐</div>
+        </li>
+        <li>
+          <div class="time">下午</div>
+          <div class="place">返回西面補 Olive Young 伴手禮，取行李</div>
+          <div class="desc">西面 Olive Young 密集，代購隨時補；預留足夠機場時間。</div>
+        </li>
+        <li>
+          <div class="time">返程</div>
+          <div class="place">西面站 → 地鐵轉機場輕軌 → 金海機場</div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ 男裝 ============ -->
+  <section>
+    <h2>西面平價男裝清單</h2>
+    <div class="grid">
+      <div class="item">
+        <div class="name">Musinsa Standard 西面店 <span style="color:var(--green)">首推</span></div>
+        <div class="meta">基礎休閒｜牛仔・襯衫・厚外套・長褲</div>
+        <div class="note">韓國國民版型，無 logo 簡約款多，淡季常折扣，可退稅。11:00–21:00。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/무신사스탠다드+서면점" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">8Seconds 三井塔店</div>
+        <div class="meta">通勤休閒｜針織・大衣・牛仔</div>
+        <div class="note">版型不寬垮，日常好穿，位於三井塔 3F。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/에잇세컨즈+부산삼정타워점" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">SPAO 西面中央店</div>
+        <div class="meta">平價實穿｜毛衣・內搭・休閒褲・聯名</div>
+        <div class="note">類似 Uniqlo 定位，價格最軟，適合打底與基礎外套。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/스파오+서면중앙점" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">Wonder Place 三井塔</div>
+        <div class="meta">多品牌集合｜街頭休閒・棒球外套・衛衣</div>
+        <div class="note">男女皆有，男裝以休閒單品為主，價格區間多。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/원더플레이스+서면" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">A Land 西面店</div>
+        <div class="meta">小眾工裝・復古｜帽T・厚外套・古風單品</div>
+        <div class="note">想找比較特別的款式再逛，男裝區偏小。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/알랜드+서면점" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">田浦洞 WASSUP 小店群</div>
+        <div class="meta">本地小店｜clean fit・褲款・打底</div>
+        <div class="note">價格比連鎖更靈活，本地人挖寶為主，退稅較少。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/전포동+와섭+부산" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">西面地下街男裝區</div>
+        <div class="meta">東大門風｜厚外套・機能褲・帽T</div>
+        <div class="note">可小議價，缺點是多數無法退稅。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/서면지하상가+부산" target="_blank">Google Maps</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 美食 ============ -->
+  <section>
+    <h2>美食推薦（避開已吃過店家）</h2>
+
+    <h3>烤肉・西面為主</h3>
+    <div class="grid">
+      <div class="item">
+        <div class="name">金星會館 금성회관 釜山西面店</div>
+        <div class="meta">厚切烤肉｜店員代烤｜小菜豐富</div>
+        <div class="note">本地人常去的老舖，非網紅路線，口味穩定、價格平实。西面站 6 號出口徒步約 4 分。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/금성회관+부산서면점" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">肉包冷麵 육쌈냉면 西面店</div>
+        <div class="meta">薄切肉包冷麵｜清爽不膩</div>
+        <div class="note">和一般五花肉店風格不同，獨旅友好、座位小而精。出發前在地圖確認分店現況。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/육쌈냉면+서면점" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">烤鴨肉專門 오도리집 西面</div>
+        <div class="meta">烤鴨肉｜油脂香、較不膩</div>
+        <div class="note">吃膩豬五花可換鴨肉，風格差異明顯。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/오도리집+서면" target="_blank">Google Maps</a></div>
+      </div>
+    </div>
+
+    <h3>湯飯・獨旅友好</h3>
+    <div class="grid">
+      <div class="item">
+        <div class="name">陜川一流豬肉湯飯 합천일류돼지국밥 西面店</div>
+        <div class="meta">24 小時｜濃郁湯頭・肉量足</div>
+        <div class="note">逛街到很晚也能吃，解酒暖胃；可加辣醬調味。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/합천일류돼지국밥+서면점" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">內湖冷麵 내호냉면 西面</div>
+        <div class="meta">牛骨湯飯 + 冷麵｜湯清澈甘甜</div>
+        <div class="note">搭配泡菜很搭，喜歡清淡湯頭可選。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/내호냉면+서면" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">西面海鮮湯飯專門店</div>
+        <div class="meta">蝦・蛤蜊湯底｜鮮而不油</div>
+        <div class="note">蒸完 Spa Land 當晚餐剛好，避開油膩。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/해물국밥+서면" target="_blank">Google Maps</a></div>
+      </div>
+    </div>
+
+    <h3>咖啡・甜點</h3>
+    <div class="grid">
+      <div class="item">
+        <div class="name">Cafe Layered 新世界 Centum 店</div>
+        <div class="meta">司康・蘋果派・紅蘿蔔蛋糕｜英式復古</div>
+        <div class="note">位於百貨 B1F，Day3 逛新世界時順路；甜度適中，適合男生。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/카페레이어드+신세계센텀점" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">Cafe Mook 西面</div>
+        <div class="meta">書店氛圍｜蜂蜜奶油吐司・焦糖瑪奇朵</div>
+        <div class="note">藏在西面巷內，適合逛街中休息久坐。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/카페묵+서면" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">白淺灘海景咖啡（Cafe Roof Top 一帶）</div>
+        <div class="meta">懸崖海景｜黑咖啡 + 提拉米蘇</div>
+        <div class="note">Day1 二刷白淺灘時順路選一間看海坐下。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/흰여울마을+카페+뷰" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">五六島沿岸咖啡（Cafe Wave 一帶）</div>
+        <div class="meta">低調海岸｜人少安靜</div>
+        <div class="note">Day4 步道結束後小坐再回城區。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/오륙도+카페" target="_blank">Google Maps</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 夜景 ============ -->
+  <section>
+    <h2>夜景推薦（除廣安里・海雲台外）</h2>
+    <div class="grid">
+      <div class="item">
+        <div class="name">荒嶺山展望台 황령산 전망쉼터 <span style="color:var(--green)">最推</span></div>
+        <div class="meta">城市 + 港口 + 廣安大橋・海雲台同框｜免門票</div>
+        <div class="note">西面打車約 15–20 分；12 月日落早，17:00 前抵達看藍調時刻。山上風超冷，下山叫車需留意。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/황령산전망쉼터+부산" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">虎川文化平台 호천문화플랫폼</div>
+        <div class="meta">山坡住宅夜景｜燈光柔和・少觀光客</div>
+        <div class="note">《三流之路》取景地，沒有荒嶺山壯闊，適合安靜看夜景。建議打車上下。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/호천문화플랫폼+부산" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">The Bay 101 游艇港</div>
+        <div class="meta">濱海游艇 + 高樓燈光</div>
+        <div class="note">和海雲台沙灘不同視角，港邊咖啡廳可坐著看夜景。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/The+Bay+101+부산" target="_blank">Google Maps</a></div>
+      </div>
+      <div class="item">
+        <div class="name">釜山港大橋一帶</div>
+        <div class="meta">工業冷調夜景｜港口船燈</div>
+        <div class="note">人很少，喜歡港口氛圍再去；照明與開放時間以現場為準。</div>
+        <div class="maps"><a href="https://www.google.com/maps/search/부산항대교+야경" target="_blank">Google Maps</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 注意事項 ============ -->
+  <section>
+    <h2>實用提醒</h2>
+    <div class="tips">
+      <ul>
+        <li><strong>支付：</strong>全程 WOWPASS 可刷地鐵、公車、餐廳與多數服飾店；退稅可綁定卡片。</li>
+        <li><strong>退稅：</strong>連鎖品牌單店滿 ₩15,000 主動出示護照；地下街小店多數無法退稅。</li>
+        <li><strong>Spa Land：</strong>約 09:00–22:00，21:00 後停止入場；男女裸湯分開，裸湯區嚴禁拍照，汗蒸區可拍照。</li>
+        <li><strong>12 月穿搭：</strong>海邊與山景風比溫度更冷，厚外套、圍巾、防風外套必備；日落約 17:00，戶外行程提早安排。</li>
+        <li><strong>交通：</strong>西面為 1・2 號線交會；海雲台、Centum City 走 2 號線；白淺灘、太宗台、五六島建議公車或短程計程車。</li>
+        <li><strong>地圖：</strong>韓國 Google Maps 無法提供步行導航，實際走路建議搭配 Naver Map；本頁連結用於查詢地址與定位。</li>
+      </ul>
+      <div class="warn">
+        店家營業時間、分店狀況與價格可能調整，出發前請於 Naver Map / Google Maps 再確認一次；部分小店無明確連鎖門牌，搜尋韓文名稱最準。
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    釜山 4 日獨旅行程規劃｜純釜山・西面住宿・12 月初淡季
+  </footer>
+</div>
+
+</body>
+</html>
