@@ -1,1 +1,115 @@
-.
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>澳門 11/18–20｜三日遊</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;900&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1b3f80;--blue2:#2f5fae;--tile:#f7f3e8;--yellow:#e8b02c;--red:#b8322a;--ink:#1d2433;--mute:#5d6577;--card:#fffdf7;--line:#d9d2bd}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Noto Sans TC",system-ui,sans-serif;color:var(--ink);background:var(--tile);
+background-image:radial-gradient(circle,transparent 0 7px,rgba(27,63,128,.09) 7px 9px,transparent 9px),radial-gradient(circle,transparent 0 7px,rgba(27,63,128,.09) 7px 9px,transparent 9px);
+background-size:44px 44px;background-position:0 0,22px 22px;line-height:1.6}
+.hero{background:var(--blue);color:#fff;padding:28px 20px 34px;text-align:center;position:relative}
+.hero h1{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(2rem,8vw,3.2rem);letter-spacing:.08em}
+.hero p{margin-top:6px;color:#dbe6ff;font-size:.95rem}
+.wave{height:14px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='14'%3E%3Crect width='40' height='14' fill='%23f7f3e8'/%3E%3Cpath d='M0 7 Q10 0 20 7 T40 7 V14 H0Z' fill='%231d2433'/%3E%3C/svg%3E") repeat-x}
+nav{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;padding:10px 12px;background:var(--yellow);border-bottom:3px solid var(--blue);padding-top:max(10px,env(safe-area-inset-top))}
+nav button{flex:1 0 auto;font:700 1rem "Noto Sans TC",sans-serif;padding:10px 16px;border:2px solid var(--blue);background:#fff6d6;color:var(--blue);border-radius:8px 8px 0 0;cursor:pointer}
+nav button[aria-selected=true]{background:var(--blue);color:#fff}
+nav button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+main{max-width:760px;margin:0 auto;padding:22px 16px 60px}
+.day-head{margin:6px 0 22px;padding-bottom:14px;border-bottom:3px double var(--blue)}
+.day-head small{display:block;font-size:1rem;color:var(--red);font-weight:700}
+.day-head h2{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(2.4rem,10vw,3.8rem);line-height:1.15;color:var(--blue);margin-top:4px}
+.day-head p{color:var(--mute);margin-top:8px;font-size:1.05rem}
+ul.plan{list-style:none;padding:0;display:grid;gap:16px}
+.stop{display:grid;grid-template-columns:76px 1fr;background:var(--card);border:2px solid var(--blue);border-radius:6px;box-shadow:5px 5px 0 var(--blue2);overflow:hidden}
+.ico{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;background:var(--blue);color:#fff;padding:8px 2px;font-size:2.2rem}
+.ico b{font:700 .85rem "Noto Sans TC";color:var(--yellow)}
+.body{padding:12px 14px}
+.body h3{font-size:1.4rem;line-height:1.35;font-weight:700}
+.body p{font-size:1.05rem;color:var(--mute);margin-top:8px}
+.body p strong{color:var(--blue)}
+.body a{color:var(--blue2);font-weight:700;text-decoration:underline;text-underline-offset:3px;word-break:break-all}
+.pic{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px;margin-top:8px;border:1px solid var(--line)}
+footer{text-align:center;color:var(--mute);font-size:.8rem;padding:0 16px 30px}
+@media(max-width:420px){.stop{grid-template-columns:64px 1fr}.ico{font-size:1.9rem}}
+@media(prefers-reduced-motion:no-preference){main>section{animation:in .35s ease-out}@keyframes in{from{opacity:0}to{opacity:1}}}
+</style>
+</head>
+<body>
+<header class="hero">
+<h1>澳門・三日遊</h1>
+<p>2026/11/18（三）– 11/20（五）｜倫敦人 2 晚｜少階梯</p>
+</header>
+<div class="wave"></div>
+<nav role="tablist" id="tabs"></nav>
+<main id="view"></main>
+<footer>金額為 2026 年 10 月的概估（1 MOP ≈ 4 TWD），營業時間與票價出發前請再確認。</footer>
+
+<script>
+var SHEET_URL="https://docs.google.com/spreadsheets/d/e/2PACX-1vTTGxhiL0tRwJftJSjmVRid-ENRwicwHPswbTg9-iBvXt186yM0JdS1ja0zo6LZHO_-ALB4Vu5wjDkt/pub?gid=125746887&single=true&output=csv";
+
+/* 備用資料：試算表連不上時才會顯示。平常內容以試算表為準。 */
+var D=[
+{id:"d0",tab:"旅行筆記",date:"出發前先看",title:"旅行筆記",sub:"隨手記下的提醒與待辦，可在試算表自由修改。",items:[
+{t:"",e:"🛂",n:"證件與入境",why:"護照效期與最新入境規定，出發前再確認一次。",go:"證件放隨身包；賭場需年滿 21 歲並出示護照。"},
+{t:"",e:"💵",n:"換匯與付款",why:"澳門幣（MOP）與港幣通用，但找零一律是 MOP。",go:"計程車常不收信用卡，記得備一些現金。"},
+{t:"",e:"🧥",n:"天氣與行李",why:"11 月約 18–25°C，帶薄外套與好走的鞋。",go:"常備藥、行動電源、轉接頭放在隨身行李。"}]},
+{id:"d1",tab:"Day 1 抵澳",date:"11/18（三）",title:"抵達澳門・威尼斯水都",sub:"下午才入住，行程輕鬆，全程室內、有電梯。",items:[
+{t:"10:35",e:"✈️",n:"澳門航空 桃園→澳門",why:"約 12:50 抵達，澳門與台灣同時區，不用調時差。",go:"<strong>交通：</strong>入境後到機場外搭計程車，約 MOP 60–80（約 TWD 240–320），三人同車平均最划算；也可詢問倫敦人／威尼斯人免費穿梭巴士乘車處。"},
+{t:"13:30",e:"🏨",n:"倫敦人 寄放行李／入住",why:"<strong>推薦原因：</strong>常規 15:00 入住，先寄行李不耽誤時間。",go:"<strong>交通：</strong>機場直達酒店門口，無須轉乘。"},
+{t:"14:00",e:"🥪",n:"午餐：豬扒包＋葡式蛋撻",why:"<strong>推薦原因：</strong>豬扒包是澳門人的日常，威尼斯人「澳門街」集合多家老字號，一站吃完不用走遠。",go:"<strong>交通：</strong>倫敦人經室內連廊步行至威尼斯人，約 10 分鐘。預估 MOP 100–130／人。"},
+{t:"15:30",e:"🚣",n:"威尼斯人 貢多拉船",why:"<strong>推薦原因：</strong>全程坐著，約 15–20 分鐘，天花板是藍天白雲。",go:"<strong>交通：</strong>館內步行即到。票價約 MOP 168／人。"},
+{t:"17:30",e:"🍜",n:"晚餐：港式茶餐廳／糯米飯",why:"<strong>推薦原因：</strong>生炒糯米飯、艇仔粥、菠蘿油配絲襪奶茶。",go:"<strong>交通：</strong>威尼斯人／倫敦人美食街步行。預估 MOP 120–150／人。"},
+{t:"19:30",e:"🎰",n:"倫敦人賭場 小賭怡情",why:"<strong>推薦原因：</strong>就在酒店內，累了馬上回房，先講好上限。",go:"<strong>交通：</strong>館內電梯。建議總額 MOP 600，21:00 前回房。"}]},
+{id:"d2",tab:"Day 2 老城",date:"11/19（四）",title:"葡韻老城・水舞間之夜",sub:"早上看世遺，傍晚吃飯店餐，晚上看水舞間。",items:[
+{t:"09:00",e:"🏛️",n:"議事亭前地・大三巴牌坊",why:"<strong>推薦原因：</strong>澳門的象徵，前地是平地，波浪紋地磚很好拍。",go:"<strong>交通：</strong>酒店門口搭計程車，約 MOP 80–100。"},
+{t:"10:30",e:"🥮",n:"手信：杏仁餅／蛋卷",why:"<strong>推薦原因：</strong>現烤杏仁餅可試吃，順便買伴手禮。",go:"<strong>交通：</strong>前地到大三巴步行約 5 分鐘。預估 MOP 100–150。"},
+{t:"12:00",e:"🍮",n:"午餐：葡國菜＋雙皮奶",why:"<strong>推薦原因：</strong>葡國雞、馬介休球、海鮮燴飯是澳門獨有的中葡混血味。",go:"<strong>交通：</strong>計程車到氹仔官也街約 MOP 70–90。預估 MOP 250–300／人。"},
+{t:"14:00",e:"🏘️",n:"氹仔官也街・龍環葡韻",why:"<strong>推薦原因：</strong>粉彩小房子與葡式街景，節奏慢、有座椅。",go:"<strong>交通：</strong>午餐地點附近步行，免費。"},
+{t:"15:30",e:"😴",n:"回酒店休息",why:"<strong>推薦原因：</strong>晚上有大行程，先休息才有精神。",go:"<strong>交通：</strong>計程車約 MOP 50–60。"},
+{t:"17:00",e:"🍽️",n:"飯店餐：倫敦人酒店內餐廳",why:"<strong>推薦原因：</strong>建議選粵菜或中式餐廳，請提前訂位並備註長輩。",go:"<strong>交通：</strong>酒店內步行。預估 MOP 350–450／人。"},
+{t:"19:30",e:"🌊",n:"新濠天地 水舞間",why:"<strong>推薦原因：</strong>澳門最具代表的大秀，約 90 分鐘，散場後 22:00 前可回酒店。",go:"<strong>交通：</strong>計程車約 MOP 25，或走連廊。票價約 MOP 800–1,000／人。"}]},
+{id:"d3",tab:"Day 3 返台",date:"11/20（五）",title:"巴黎鐵塔・滿載而歸",sub:"上午輕鬆逛，中午前收拾，提早前往機場。",items:[
+{t:"08:30",e:"☕",n:"酒店早餐",why:"<strong>推薦原因：</strong>先吃飽再出門，退房手續可一併處理。",go:"<strong>交通：</strong>酒店內。"},
+{t:"10:00",e:"🗼",n:"澳門巴黎人 艾菲爾鐵塔",why:"<strong>推薦原因：</strong>搭電梯上到平台，可俯瞰金光大道。",go:"<strong>交通：</strong>走連廊約 10 分鐘。門票約 MOP 100／人。"},
+{t:"11:30",e:"🎲",n:"最後一把：賭場小賭",why:"<strong>推薦原因：</strong>回台前收尾，見好就收。",go:"<strong>交通：</strong>館內步行。預算 MOP 200–300。"},
+{t:"12:30",e:"🥟",n:"午餐：廣式點心／雲吞麵",why:"<strong>推薦原因：</strong>吃得清淡，也不怕趕時間。",go:"<strong>交通：</strong>巴黎人或倫敦人內餐廳。預估 MOP 120–150／人。"},
+{t:"14:00",e:"🧳",n:"取行李・前往機場",why:"<strong>推薦原因：</strong>18:45 起飛，建議 15:30 前抵達機場。",go:"<strong>交通：</strong>計程車約 MOP 60–80。"}]}
+];
+
+var tabs=document.getElementById("tabs"),view=document.getElementById("view"),all=[];
+
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")}
+function fmt(s){return esc(s).replace(/\r?\n/g,"<br>").replace(/\[([^\]]+)\]\((https?:\/\/[^\s)"]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/^(推薦原因：|交通：)/,"<strong>$1</strong>")}
+
+function dayHTML(d){
+var h='<section><div class="day-head"><small>'+d.date+'</small><h2>'+d.title+'</h2><p>'+d.sub+'</p></div><ul class="plan">';
+d.items.forEach(function(i){h+='<li class="stop"><div class="ico">'+i.e+(i.t?'<b>'+i.t+'</b>':'')+'</div><div class="body"><h3>'+i.n+'</h3>'+(i.why?'<p>'+i.why+'</p>':'')+(i.go?'<p>'+i.go+'</p>':'')+(i.img?'<img class="pic" loading="lazy" src="'+esc(i.img)+'" alt="'+esc(i.n)+'">':'')+'</div></li>';});
+return h+'</ul></section>';}
+
+function parseCSV(t){var r=[],row=[],f="",q=false,i,c;for(i=0;i<t.length;i++){c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==","){row.push(f);f=""}else if(c=="\n"||c=="\r"){if(c=="\r"&&t[i+1]=="\n")i++;row.push(f);r.push(row);row=[];f=""}else f+=c}if(f!==""||row.length){row.push(f);r.push(row)}return r}
+
+function fromSheet(t){var rows=parseCSV(t.replace(/^\uFEFF/,"")),h=rows.shift(),m={},days=[],by={};h.forEach(function(k,i){m[k.trim()]=i});
+rows.forEach(function(r){function g(k){return (r[m[k]]||"").trim()}var id=g("day");if(!id||!g("name"))return;
+var d=by[id];if(!d){d=by[id]={id:id,tab:id,date:"",title:"",sub:"",items:[]};days.push(d)}
+["tab","date","title","sub"].forEach(function(k){if(!d[k]||d[k]===id)d[k]=g(k)||d[k]});
+d.items.push({t:g("time"),e:g("emoji")||"📍",n:esc(g("name")),img:g("img"),why:fmt(g("why")),go:fmt(g("go"))})});
+return days}
+
+function build(){all=D.map(function(d){return{id:d.id,tab:d.tab,html:dayHTML(d)}});tabs.innerHTML="";
+all.forEach(function(x){var b=document.createElement("button");b.textContent=x.tab;b.setAttribute("role","tab");b.dataset.id=x.id;b.onclick=function(){show(x.id);try{history.replaceState(null,"","#"+x.id)}catch(e){}};tabs.appendChild(b);})}
+
+var cur=(location.hash||"").slice(1);
+function show(id){cur=id;var x=all.filter(function(a){return a.id===id})[0]||all[0];view.innerHTML=x.html;
+Array.prototype.forEach.call(tabs.children,function(b){b.setAttribute("aria-selected",b.dataset.id===x.id)});window.scrollTo(0,0)}
+
+build();show(cur);
+if(SHEET_URL){fetch(SHEET_URL+(SHEET_URL.indexOf("?")<0?"?":"&")+"t="+Date.now()).then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var n=fromSheet(t);if(n.length){D=n;build();show(cur)}}).catch(function(){})}
+</script>
+</body>
+</html>
