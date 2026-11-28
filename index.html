@@ -6,16 +6,18 @@
 <title>釜山4日獨旅行程 | 西面住宿版</title>
 <style>
   :root{
-    --bg:#0f1115;
-    --card:#1a1d24;
-    --card2:#22262f;
-    --line:#2e333d;
-    --text:#e8eaed;
-    --muted:#9aa3b2;
-    --accent:#ff8a5c;
-    --accent2:#5cc8ff;
-    --green:#7bd88f;
-    --radius:16px;
+    --bg:#eaf3f6;
+    --card:#ffffff;
+    --card2:#f4fafb;
+    --line:#d4e6ec;
+    --text:#1d343d;
+    --muted:#64818c;
+    --sea:#0e7c9c;
+    --sea-deep:#0a5a73;
+    --sand:#e8b06a;
+    --coral:#ff7a59;
+    --foam:#bfe6ee;
+    --radius:18px;
   }
   *{box-sizing:border-box;margin:0;padding:0}
   body{
@@ -24,68 +26,80 @@
     padding:0 0 60px;
   }
   .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+  /* 海面波浪 Hero */
   header{
-    padding:48px 20px 32px;text-align:center;
-    background:linear-gradient(160deg,#1b2230 0%,#0f1115 70%);
-    border-bottom:1px solid var(--line);
+    position:relative;
+    padding:56px 20px 64px;text-align:center;
+    background:linear-gradient(180deg,#0a5a73 0%,#0e7c9c 55%,#3aa8c4 100%);
+    color:#fff;overflow:hidden;
   }
-  header h1{font-size:30px;letter-spacing:1px;margin-bottom:10px}
-  header p{color:var(--muted);font-size:15px}
+  header::after{
+    content:"";position:absolute;left:0;right:0;bottom:-1px;height:48px;
+    background:
+      radial-gradient(60px 30px at 20% 100%, var(--bg) 98%, transparent) repeat-x;
+    background-size:120px 48px;
+    -webkit-mask:radial-gradient(60px 30px at 20% 100%, #000 98%, transparent) repeat-x;
+            mask:radial-gradient(60px 30px at 20% 100%, #000 98%, transparent) repeat-x;
+    background-size:120px 48px;
+  }
+  header h1{font-size:30px;letter-spacing:2px;margin-bottom:10px;text-shadow:0 2px 8px rgba(0,0,0,.18)}
+  header p{color:#e6f4f8;font-size:15px}
   .tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
-  .tag{background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:5px 13px;font-size:13px;color:var(--muted)}
-  .tag.hl{color:var(--accent);border-color:#3d2a22}
+  .tag{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:5px 13px;font-size:13px;color:#fff}
+  .tag.hl{background:var(--coral);border-color:var(--coral)}
 
   .overview{
     display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
     gap:14px;margin:28px 0;
   }
-  .ov-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
-  .ov-card .num{font-size:22px;font-weight:700;color:var(--accent2)}
+  .ov-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:0 4px 14px rgba(14,124,156,.08)}
+  .ov-card .num{font-size:22px;font-weight:700;color:var(--sea)}
   .ov-card .label{font-size:13px;color:var(--muted);margin-top:4px}
 
   section{margin-top:36px}
-  h2{font-size:22px;margin-bottom:18px;padding-left:12px;border-left:4px solid var(--accent)}
-  h3{font-size:17px;margin:18px 0 10px;color:var(--accent2)}
+  h2{font-size:22px;margin-bottom:18px;padding-left:12px;border-left:4px solid var(--sea)}
+  h3{font-size:17px;margin:18px 0 10px;color:var(--sea-deep)}
 
   .day{
     background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-    padding:22px;margin-bottom:20px;
+    padding:22px;margin-bottom:20px;box-shadow:0 4px 14px rgba(14,124,156,.08);
   }
   .day-head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px;flex-wrap:wrap}
-  .day-badge{background:var(--accent);color:#0f1115;font-weight:700;border-radius:10px;padding:4px 12px;font-size:14px}
+  .day-badge{background:var(--sea);color:#fff;font-weight:700;border-radius:10px;padding:4px 12px;font-size:14px}
   .day-title{font-size:18px;font-weight:600}
   .day-sub{color:var(--muted);font-size:13px}
 
   .timeline{list-style:none}
-  .timeline li{position:relative;padding:0 0 18px 28px;border-left:1px dashed var(--line);margin-left:8px}
+  .timeline li{position:relative;padding:0 0 18px 28px;border-left:1px dashed var(--foam);margin-left:8px}
   .timeline li:last-child{border-left:none;padding-bottom:0}
   .timeline li::before{
     content:"";position:absolute;left:-6px;top:6px;width:11px;height:11px;border-radius:50%;
-    background:var(--accent2);border:2px solid var(--bg);
+    background:var(--sand);border:2px solid var(--card);
   }
   .time{font-size:13px;color:var(--muted)}
   .place{font-weight:600;margin:2px 0}
-  .desc{font-size:14px;color:#c4cbd6}
+  .desc{font-size:14px;color:#3d5a64}
   .maps{margin-top:6px}
   .maps a{
-    display:inline-block;font-size:12.5px;color:var(--accent2);text-decoration:none;
+    display:inline-block;font-size:12.5px;color:var(--sea);text-decoration:none;
     border:1px solid var(--line);border-radius:8px;padding:3px 10px;margin:3px 6px 0 0;
     background:var(--card2);
   }
-  .maps a:hover{border-color:var(--accent2)}
+  .maps a:hover{border-color:var(--sea)}
 
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
-  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+  .item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:0 3px 10px rgba(14,124,156,.06)}
   .item .name{font-weight:600;margin-bottom:4px}
   .item .meta{font-size:13px;color:var(--muted);margin-bottom:6px}
-  .item .note{font-size:13.5px;color:#c4cbd6}
-  .item a{color:var(--accent2);text-decoration:none;font-size:13px}
+  .item .note{font-size:13.5px;color:#3d5a64}
+  .item a{color:var(--sea);text-decoration:none;font-size:13px}
 
-  .tips{background:var(--card2);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .tips{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
   .tips ul{padding-left:18px}
-  .tips li{margin:8px 0;font-size:14px;color:#c4cbd6}
+  .tips li{margin:8px 0;font-size:14px;color:#3d5a64}
 
-  .warn{background:#2a1f1c;border:1px solid #4a3028;border-radius:12px;padding:14px 16px;margin-top:14px;font-size:13.5px;color:#f0c4b4}
+  .warn{background:#fdeee9;border:1px solid #f6c6b6;border-radius:12px;padding:14px 16px;margin-top:14px;font-size:13.5px;color:#a8442c}
 
   footer{margin-top:50px;text-align:center;color:var(--muted);font-size:13px}
   @media(max-width:600px){
@@ -298,7 +312,7 @@
     <h2>西面平價男裝清單</h2>
     <div class="grid">
       <div class="item">
-        <div class="name">Musinsa Standard 西面店 <span style="color:var(--green)">首推</span></div>
+        <div class="name">Musinsa Standard 西面店 <span style="color:var(--sea)">首推</span></div>
         <div class="meta">基礎休閒｜牛仔・襯衫・厚外套・長褲</div>
         <div class="note">韓國國民版型，無 logo 簡約款多，淡季常折扣，可退稅。11:00–21:00。</div>
         <div class="maps"><a href="https://www.google.com/maps/search/무신사스탠다드+서면점" target="_blank">Google Maps</a></div>
@@ -424,7 +438,7 @@
     <h2>夜景推薦（除廣安里・海雲台外）</h2>
     <div class="grid">
       <div class="item">
-        <div class="name">荒嶺山展望台 황령산 전망쉼터 <span style="color:var(--green)">最推</span></div>
+        <div class="name">荒嶺山展望台 황령산 전망쉼터 <span style="color:var(--sea)">最推</span></div>
         <div class="meta">城市 + 港口 + 廣安大橋・海雲台同框｜免門票</div>
         <div class="note">西面打車約 15–20 分；12 月日落早，17:00 前抵達看藍調時刻。山上風超冷，下山叫車需留意。</div>
         <div class="maps"><a href="https://www.google.com/maps/search/황령산전망쉼터+부산" target="_blank">Google Maps</a></div>
@@ -434,12 +448,6 @@
         <div class="meta">山坡住宅夜景｜燈光柔和・少觀光客</div>
         <div class="note">《三流之路》取景地，沒有荒嶺山壯闊，適合安靜看夜景。建議打車上下。</div>
         <div class="maps"><a href="https://www.google.com/maps/search/호천문화플랫폼+부산" target="_blank">Google Maps</a></div>
-      </div>
-      <div class="item">
-        <div class="name">The Bay 101 游艇港</div>
-        <div class="meta">濱海游艇 + 高樓燈光</div>
-        <div class="note">和海雲台沙灘不同視角，港邊咖啡廳可坐著看夜景。</div>
-        <div class="maps"><a href="https://www.google.com/maps/search/The+Bay+101+부산" target="_blank">Google Maps</a></div>
       </div>
       <div class="item">
         <div class="name">釜山港大橋一帶</div>
