@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>釜山第三次｜12/6–12/10 獨旅行程</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0e2a47; --sea:#1b7f96; --foam:#e8f3f6; --paper:#f7fbfc; --ink:#14242f;
+  --muted:#5a6f7b; --line:#cfe1e7; --sun:#ff7a3d; --card:#ffffff;
+  --serif:"Noto Serif TC","Songti TC",serif; --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --navy:#08182a; --sea:#4fb6cc; --foam:#0f2233; --paper:#0b1a28; --ink:#e6f1f5;
+    --muted:#9ab3bf; --line:#22394a; --card:#122c40; color-scheme:dark;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.7 var(--sans);padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+
+/* hero: boarding pass over the harbour */
+.hero{background:linear-gradient(180deg,#0e2a47 0%,#12506a 70%,#1b7f96 100%);color:#fff;padding:calc(48px + env(safe-area-inset-top,0px)) 20px 0;position:relative;overflow:hidden}
+.hero-in{max-width:880px;margin:0 auto}
+.hero h1{font:900 clamp(40px,9vw,76px)/1.05 var(--serif);margin:0 0 8px;letter-spacing:.02em}
+.hero p.sub{margin:0 0 28px;color:#cfe6ee;max-width:34em}
+.pass{display:grid;grid-template-columns:1fr auto;background:#fff;color:#14242f;border-radius:14px;max-width:560px;position:relative;box-shadow:0 12px 30px rgba(0,0,0,.28);margin-bottom:-36px;z-index:2}
+.pass .l{padding:16px 20px;border-right:2px dashed #b9cfd7}
+.pass .r{padding:16px 20px;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.pass small{display:block;color:#5a6f7b;font-size:12px}
+.pass b{font:700 20px/1.3 var(--serif)}
+.route{display:flex;align-items:center;gap:10px;margin-top:4px}
+.route i{flex:1;height:2px;background:repeating-linear-gradient(90deg,#1b7f96 0 6px,transparent 6px 12px)}
+.wave{display:block;width:100%;height:70px;margin-top:0}
+
+nav{position:sticky;top:0;z-index:10;background:var(--navy);padding:8px 12px;padding-top:calc(8px + env(safe-area-inset-top,0px));display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;color:#d7e9ef;text-decoration:none;font-size:14px;padding:6px 14px;border-radius:99px;border:1px solid #2a4a66}
+nav a:hover{background:var(--sea);color:#fff}
+
+main{max-width:880px;margin:0 auto;padding:56px 16px 40px}
+section{margin-bottom:56px}
+.dh{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;border-bottom:3px solid var(--navy);padding-bottom:8px;margin-bottom:6px}
+.dh h2{font:900 30px/1.2 var(--serif);margin:0}
+.dh .date{font-weight:700;color:var(--sun)}
+.theme{color:var(--muted);margin:6px 0 20px}
+
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid var(--line)}
+.stop{position:relative;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 14px}
+.stop::before{content:"";position:absolute;left:-30px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--sea);border:3px solid var(--paper)}
+.stop.food::before{background:var(--sun)}
+.stop .t{font-size:13px;color:var(--muted);font-weight:500}
+.stop h3{font:700 18px/1.4 var(--serif);margin:0 0 4px}
+.stop p{margin:0 0 10px;color:var(--muted);font-size:15px}
+.map{display:inline-block;font-size:14px;font-weight:700;text-decoration:none;color:#fff;background:var(--sea);padding:5px 14px;border-radius:99px}
+.map:hover{background:var(--navy)}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;background:var(--foam);color:var(--sea);margin-left:6px;vertical-align:2px}
+
+.box{background:var(--foam);border-radius:12px;padding:18px 20px}
+.box h3{font:700 18px var(--serif);margin:0 0 10px}
+.box ul{margin:0;padding-left:20px}
+.box li{margin:6px 0}
+.box li a.map{margin-left:6px;padding:1px 10px;font-size:13px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.alt{border:2px dashed var(--sea);background:transparent}
+footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 16px calc(32px + env(safe-area-inset-bottom,0px))}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:520px){.pass{grid-template-columns:1fr}.pass .l{border-right:0;border-bottom:2px dashed #b9cfd7}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-in">
+    <h1>釜山 第三次</h1>
+    <p class="sub">獨旅、住西面、早去晚回。避開影島與國際市場，把時間留給白淺灘、海雲台、新世界和汗蒸幕。</p>
+    <div class="pass" aria-label="行程資訊">
+      <div class="l">
+        <small>旅程</small>
+        <div class="route"><b>TPE</b><i></i><b>PUS</b></div>
+        <small>12/6（日）早班去 ・ 12/10（四）晚班回</small>
+      </div>
+      <div class="r"><small>住宿</small><b>西面</b></div>
+    </div>
+  </div>
+  <svg class="wave" viewBox="0 0 1200 70" preserveAspectRatio="none" aria-hidden="true"><path d="M0 35 Q150 0 300 35 T600 35 T900 35 T1200 35 V70 H0Z" fill="var(--paper)"/></svg>
+</header>
+
+<nav aria-label="行程導覽">
+  <a href="#d1">Day 1 西面</a><a href="#d2">Day 2 白淺灘</a><a href="#d3">Day 3 海雲台</a><a href="#d4">Day 4 新世界</a><a href="#d5">12/10 回程</a><a href="#tips">買衣・夜景・美食</a>
+</nav>
+
+<main id="app"></main>
+<footer>地圖連結為 Google Maps 搜尋，營業時間與店家資訊請出發前再確認。</footer>
+
+<script>
+const G = q => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(q);
+const days = [
+ {id:"d1", t:"Day 1", date:"12/6（日）", theme:"早班抵達，以西面為中心輕鬆開場",
+  slots:{早上:[["抵達西面、放行李","西面站 부산 서면역","金海機場搭輕軌＋地鐵"]],
+   中午:[["西面豬肉湯飯街","서면 돼지국밥 골목","午餐"],["田浦咖啡街","전포카페거리 부산","咖啡休息"],["西面地下商街","서면 지하상가","逛平價服飾"]],
+   晚上:[["西面烤牛腸","서면 막창구이","晚餐"],["黃嶺山烽燧台","황령산 봉수대","夜景，記得帶外套"]]}},
+ {id:"d2", t:"Day 2", date:"12/7（一）", theme:"白淺灘＋南浦洞",
+  slots:{早上:[["白淺灘文化村","흰여울문화마을","人少、光線好"]],
+   中午:[["密陽豬肉湯飯","밀양돼지국밥 부산","午餐"],["BIFF 種子糖餅","BIFF광장 씨앗호떡","甜點"],["南浦洞咖啡廳","남포동 카페","休息"]],
+   晚上:[["龍頭山公園釜山塔","용두산공원 부산타워","夜景"],["西面晚餐","서면 맛집","回西面吃"]]}},
+ {id:"d3", t:"Day 3", date:"12/8（二）", theme:"海雲台日",
+  slots:{早上:[["青沙浦","청사포","安靜小漁港"],["海雲台藍線公園","해운대 블루라인파크","海岸列車／天空膠囊"]],
+   中午:[["海雲台市場","해운대시장","午餐小吃"],["海雲台海水浴場","해운대해수욕장","散步"],["Dalmaji 賞月路","달맞이길","輕鬆步道"]],
+   晚上:[["海雲台海景咖啡廳","해운대 오션뷰 카페","看日落"]]}},
+ {id:"d4", t:"Day 4", date:"12/9（三）", theme:"新世界＋汗蒸幕",
+  slots:{早上:[["新世界 Centum City","신세계 센텀시티","認真逛"]],
+   中午:[["電影殿堂","영화의전당 부산","建築拍照"]],
+   晚上:[["Spa Land 汗蒸幕","스파랜드 센텀시티","泡湯 2–3 小時"],["Centum City 美食街","신세계 센텀시티 푸드코트","晚餐"]]}},
+ {id:"d5", t:"12/10", date:"（四）晚班回程", theme:"半天輕鬆收尾",
+  slots:{早上:[["西面退房、寄放行李","서면역 부산","最後補貨"]],
+   中午:[["田浦咖啡街","전포카페거리 부산","挑沒去過的店"]],
+   晚上:[["前往金海機場","김해국제공항","提前 3 小時抵達"]]}}
+];
+
+const app = document.getElementById("app");
+const link = q => `<a class="map" href="${G(q)}" target="_blank" rel="noopener">地圖</a>`;
+let html = "";
+for (const d of days) {
+  html += `<section id="${d.id}"><div class="dh"><h2>${d.t}</h2><span class="date">${d.date}</span></div><p class="theme">${d.theme}</p><div class="grid">`;
+  for (const [k, items] of Object.entries(d.slots)) {
+    html += `<div class="box"><h3>${k}</h3><ul>${items.map(([n,q,note]) => `<li>${n}${note ? "（" + note + "）" : ""}${link(q)}</li>`).join("")}</ul></div>`;
+  }
+  html += `</div></section>`;
+}
+
+const li = (items) => items.map(([n, q, note]) => `<li>${n}${note ? "（" + note + "）" : ""}<a class="map" href="${G(q)}" target="_blank" rel="noopener">地圖</a></li>`).join("");
+html += `<section id="tips"><div class="dh"><h2>買衣・夜景・美食</h2></div>
+<div class="grid" style="margin-top:20px">
+ <div class="box"><h3>平價男裝</h3><ul>${li([
+  ["SPAO 西面店","스파오 서면"],["TOPTEN 西面店","탑텐 서면"],["8seconds 西面店","에잇세컨즈 서면"],["Musinsa Standard 西面","무신사 스탠다드 서면"],["西面地下商街","서면 지하상가"]])}</ul></div>
+ <div class="box"><h3>夜景（廣安里、海雲台之外）</h3><ul>${li([
+  ["黃嶺山烽燧台","황령산 봉수대","Day 1"],["龍頭山公園釜山塔","용두산공원 부산타워","Day 2"],["電影殿堂夜景","영화의전당 부산","Day 4"]])}</ul></div>
+ <div class="box"><h3>烤肉・湯飯</h3><ul>${li([
+  ["西面烤牛腸","서면 막창구이"],["烤牛小腸","서면 곱창구이"],["西面豬肉湯飯街","서면 돼지국밥 골목"],["密陽豬肉湯飯","밀양돼지국밥 부산"]])}</ul></div>
+ <div class="box"><h3>甜點・咖啡</h3><ul>${li([
+  ["田浦咖啡街","전포카페거리 부산"],["南浦洞咖啡廳","남포동 카페"],["BIFF 種子糖餅","BIFF광장 씨앗호떡"],["海雲台海景咖啡廳","해운대 오션뷰 카페"]])}</ul></div>
+</div>
+<div class="box alt" style="margin-top:16px"><h3>如果想排慶州（可替換 Day 2 或 Day 3）</h3>
+<p style="margin:0 0 8px;color:var(--muted)">KTX 單程約 40 分鐘，一天可逛完；冬天日落早，晚上月池特別漂亮。</p>
+<ul>${li([["新慶州站","신경주역"],["大陵苑","대릉원"],["皇理團路","황리단길"],["東宮與月池","동궁과 월지"]])}</ul></div>
+</section>`;
+app.innerHTML = html;
+</script>
+</body>
+</html>
